@@ -1,0 +1,29 @@
+Welcome to the GhostBSD_apps wiki!
+
+Hello All my GhostBSD user friends.  "is that a butter up line?"
+https://github.com/wb7odyfred/GhostBSD_apps
+
+git clone https://github.com/wb7odyfred/GhostBSD_apps
+
+su root
+mkdir /usr/share/generate_user_report
+cd <directory_of_5_files_GhostBSD_apps>
+cp * /usr/share/generate_user_report
+exit
+
+cd <directory_of_5_files_GhostBSD_apps>
+cp Generate_User_Report.desktop ~/Desktop
+
+Look at your desktop click on the Screen_ShotsApplication.png icon file
+Click on the Create Computer Report Button.
+wait a little bit
+Click on the Red circle ball to close the desktop app
+Look at your Desktop now?  Do you have a file  Report_computer_name_Date.gz?   Open with Engrampa and review your computer configuration settings and dmesg file and ifconfig file.
+
+Any Python programmer can help me update User_Report.py file to report back finished creating <Name_of_Report_File>.  And add an exit clickable button or just continue to use the "Red Ball Close" button on the window.
+
+Developers can help with User_Report.sh file updates to include relevant file printouts for GhostBSD.
+
+ I will check for file /etc/rc.conf /etc/wpa_supplicant.conf and /boot/loader.conf   These three are necessary for Wifi NetworkMgr to work.   "pciconf -lf  and usbconfig list"  would be helpful additions.
+
+This T530 has a Broadcom BlueTooth USB chipset 20702A that has NO FREEBSD driver for bluetooth connections.  Likewise there is NO FREEBSD driver for laptops containing RTL8191SEvB PCI WIFI chip set.   This is helpful information to have when a new user says, My WiFI does not work nor My Bluetooth does not work.
