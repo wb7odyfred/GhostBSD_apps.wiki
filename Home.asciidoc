@@ -1,4 +1,7 @@
-Welcome to the GhostBSD_apps wiki!
+
+== Welcome to the GhostBSD_apps wiki for Generate_User_Report!
+
+image:images/icons/screenshot1.png[Screen Grab of Generate_User_Report app]
 
 Hello All my GhostBSD user friends.  "is that a butter up line?"
 
@@ -45,8 +48,7 @@ wait a moment of time
 Click on the Red circle ball to close the desktop app
 Look at your Desktop now?  Do you have a file  Report_computer_name_Date.gz?   Open with *Engrampa* application and review your computer configuration settings and dmesg file and ifconfig file.
 
-.Ways you can help with this application
-
+.Ways you can help with this GUI Generate_User_Report application
 Any Python programmer can help me update User_Report.py file to report back finished creating <Name_of_Report_File>.  And add an exit clickable button or just continue to use the "Red Ball Close" button on the GUI window.
 
 Developers can help with User_Report.sh file updates to include relevant file printouts for GhostBSD.
