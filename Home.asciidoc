@@ -1,7 +1,7 @@
 Welcome to the GhostBSD_apps wiki!
 
 Hello All my GhostBSD user friends.  "is that a butter up line?"
-https://github.com/wb7odyfred/GhostBSD_apps
+https://github.com/wb7odyfred/GhostBSD_apps[GhostBSD_apps  Generate_User_Report]
 
 git clone https://github.com/wb7odyfred/GhostBSD_apps
 
@@ -14,11 +14,11 @@ exit
 cd <directory_of_5_files_GhostBSD_apps>
 cp Generate_User_Report.desktop ~/Desktop
 
-Look at your desktop click on the Screen_ShotsApplication.png icon file
-Click on the Create Computer Report Button.
-wait a little bit
+Look at your desktop, Click on the Screen_ShotsApplication.png icon file
+Then Click on the Create Computer Report Button.
+wait a moment of time
 Click on the Red circle ball to close the desktop app
-Look at your Desktop now?  Do you have a file  Report_computer_name_Date.gz?   Open with Engrampa and review your computer configuration settings and dmesg file and ifconfig file.
+Look at your Desktop now?  Do you have a file  Report_computer_name_Date.gz?   Open with Engrampa application and review your computer configuration settings and dmesg file and ifconfig file.
 
 Any Python programmer can help me update User_Report.py file to report back finished creating <Name_of_Report_File>.  And add an exit clickable button or just continue to use the "Red Ball Close" button on the window.
 
